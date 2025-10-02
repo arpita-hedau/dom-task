@@ -1,0 +1,23 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body,html{
+    height: 100%;
+    width: 100%;
+}
+
+body{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+}
+img{
+    height: 300px;
+    width: 200px;
+}
+button{
+    padding: 10px 20px;
+}

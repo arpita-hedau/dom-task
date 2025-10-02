@@ -1,0 +1,252 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+body,html{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    color: white;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color:black;
+    color: white;
+    padding: 10px 30px;
+    position: fixed;
+    gap: 20px;
+    z-index: 11;
+}
+
+#hidden-side{
+    height: 520px;
+    width: 20%;
+    background-color:black;
+    position: absolute;
+    left: -20%;
+    top: 0%;
+    z-index: 10;
+    transition: all ease-out 0.3s;
+    padding: 10px;
+}
+#first{
+    margin-top: 70px;
+    height: 150px;
+    width: 100%;
+    border-bottom: 1px solid white;
+}
+.one{
+    display: flex;
+    padding: 10px;
+    margin-left: 10px;
+    gap: 25px;
+}
+.one i{
+    font-size: 20px;
+}
+.one p{
+    font-weight: 500;
+}
+
+#second{
+    height: 300px;
+    width: 100%;
+    /* border: 1px solid white; */
+    padding: 10px;
+}
+
+
+
+#part-1{
+    display: flex;
+    align-items: center;
+    width: 200px;
+    gap: 20px;
+}
+
+#part-1 h1{
+    font-size: 20px;
+    font-weight: 100;
+}
+#search{
+    width: 600px;
+    padding-left:10px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 1px solid gray;
+    border-radius: 20px;
+    margin-left: 10px;
+    color: grey;
+    font-size: 17px;
+
+}
+#search-icon{
+    height: 100%;
+    width: 55px;
+    border-bottom-right-radius: 20px;
+    border-top-right-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(68, 67, 67);
+    color: white;
+}
+#voice{
+    background-color: rgb(68, 67, 67);
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 50%;
+}
+#create{
+    background-color: rgb(68, 67, 67);
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 20px;
+}
+#bell{
+    font-size: 17px;
+}
+#name{
+     background-color: purple;
+     color: white;
+    padding: 8px 12px;
+    font-size: 16px;
+    border-radius: 40px;
+}
+
+section{
+height: 500px;
+width: 100%;
+/* border: 2px solid red; */
+display: flex;
+}
+#left-part{
+    height: 400px;
+    width: 80px;
+/* border: 2px solid pink; */
+position: fixed;
+margin-top: 50px;
+z-index: 6;
+}
+.icons{
+    width: 100%;
+    height: 79px;
+    /* border: 1px solid white; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    font-size: 25px;
+}
+.icons p{
+    font-size: 10px;
+    margin-top: 5px;
+}
+#main-part{
+    /* height: 100%; */
+    /* width: 100%; */
+    margin-left: 30px;
+    margin-top: 50px;
+    /* border: 2px solid skyblue; */
+}
+#upper-part{
+    width: 100%;
+    height: 60px;
+    /* border: 2px solid lightcoral; */
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    position: fixed;
+    background-color: black;
+    margin-top: 10px;
+}
+#upper-part h4{
+    background-color: rgb(54, 53, 53);
+    padding: 5px 10px;
+    font-weight: 600;
+    border-radius: 10px;
+    font-size: 15px;
+    cursor: pointer;
+     transition: all ease 0.9s;
+}
+#upper-part h3{
+    color: white;
+    background-color: rgb(34, 33, 33);
+    padding: 5px;
+    border-radius: 30px;
+
+}
+#upper-part h4:hover{
+   scale: 1.1;
+   background-color: #fff;
+   color: black;
+   
+}
+
+#lower-part{
+    width: 100%;
+    height: 90%;
+    /* border: 2px solid crimson; */
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 100px;
+}
+#lower-part .box{
+    height: 280px;
+    width: 320px;
+    /* border: 1px solid white; */
+    border-radius: 15px;
+
+}
+.box{
+    cursor: pointer;
+}
+
+.box img{
+    height: 55%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 15px;
+    cursor: pointer;
+    /* display: none; */
+}
+iframe{
+    display: none;
+}
+.part-2{
+    width: 100%;
+    height: 39%;
+    /* border: 1px solid salmon; */
+    display: flex;
+}
+.part-2 h4{
+    margin-top: 10px;
+    font-size: 14px;
+}
+.part-2 p{
+    font-size: 13px;
+    margin: 5px;
+}
+
+.logo{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+}
+.logo img{
+    height: 35px;
+    width: 35px;
+    border-radius: 50%;
+    margin: 10px;
+}
+
